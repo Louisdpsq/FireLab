@@ -1,6 +1,6 @@
 #!/bin/bash
 # Fire Lab - rebuild the public website (no server) and publish it to GitHub Pages.
-# Site: https://elioelioelio9.github.io/firelab/
+# Site: https://louisdpsq.github.io/FireLab/
 trap 'echo; read -r -p "Appuie sur Entrée pour fermer cette fenêtre…" _' EXIT
 cd "$(dirname "$0")" || exit 1
 export PATH="/opt/homebrew/bin:/usr/local/bin:$PATH"
@@ -14,4 +14,4 @@ echo "==> Publication sur la branche gh-pages…"
 REMOTE=$(git remote get-url origin)
 cd .site && rm -rf .git && git init -q -b gh-pages && git add -A && git commit -qm "Fire Lab website" && git push -qf "$REMOTE" gh-pages
 cd .. && rm -rf .site
-echo "En ligne dans 1 à 2 minutes : https://elioelioelio9.github.io/firelab/"
+echo "En ligne dans 1 à 2 minutes : https://louisdpsq.github.io/FireLab/"

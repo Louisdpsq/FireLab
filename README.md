@@ -1,7 +1,7 @@
 # Fire Lab
 
 
-**Live site (no install):** https://elioelioelio9.github.io/firelab/ — a server-less build: fixed answers are pre-exported (`scripts/export_static.py`), filtering and the data export run in the browser, and a typed question is matched to the closest of ~55 prepared questions. To update it after a change: `publish_site.command`.
+**Live site (no install):** https://louisdpsq.github.io/FireLab/ — a server-less build: fixed answers are pre-exported (`scripts/export_static.py`), filtering and the data export run in the browser, and a typed question is matched to the closest of ~55 prepared questions. To update it after a change: `publish_site.command`.
 
 **Fire-safety evidence from NASA microgravity combustion data.**
 NASA Space Apps Challenge 2026 — *Flame in Freefall: SI-powered fire safety insights from microgravity combustion data.*
@@ -12,7 +12,7 @@ Fire Lab turns the combustion investigations of NASA's [Physical Sciences Inform
 - **what their tested conditions cover** and where data is missing,
 - **modelling-ready data**, with every value traceable to its NASA file, row and DOI.
 
-![Mission control](docs/img/mission.png)
+![Mission page](docs/img/mission.png)
 
 ---
 
@@ -31,9 +31,11 @@ Fire Lab turns the combustion investigations of NASA's [Physical Sciences Inform
 
 **Data & method.** The export tool (filtered table → ZIP with data dictionary, provenance and limitations) followed by the method, the ranking rules, the limits and the credits. The graph can be downloaded as an Obsidian vault.
 
+![Mars base](docs/img/mars_base.png)
+
 The fire model is tuned to reproduce qualitative trends in the PSI data; it is labelled as an educational model, not a validated CFD code. Image and model provenance: [docs/CREDITS.md](docs/CREDITS.md).
 
-| Earth: buoyant plume, ceiling alarm in seconds | Orbit, ventilation on: smoke follows the airflow |
+| Earth (crew capsule, 1 g): the plume rises to the ceiling | ISS (0 g), ventilation on: smoke follows the airflow |
 |---|---|
 | ![Earth](docs/img/firelab_earth.png) | ![ISS](docs/img/firelab_iss.png) |
 
@@ -58,9 +60,9 @@ All of these are computed from the NASA tables or quoted from PSI records:
 - **1 g and microgravity can rank materials differently.** In SAFFIRE-II, all four silicone samples barely burned in microgravity at 20 cm/s, while two of the four matching 1-g reference burns were complete.
 - **There are no partial-gravity combustion data yet.** Fire Lab never treats Moon or Mars conditions as microgravity: those results are shown as *bounded only*.
 
-| Ranking with explanations | Coverage map |
+| Question with a sourced answer | What is missing for the Moon |
 |---|---|
-| ![Find evidence](docs/img/find.png) | ![Conditions map](docs/img/map.png) |
+| ![Evidence question](docs/img/find.png) | ![Moon question](docs/img/map.png) |
 
 ---
 
