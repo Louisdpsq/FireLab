@@ -83,7 +83,8 @@ export default function FireLab() {
   const { firePreset, setFirePreset, fireSetup, setFireSetup, setEvidenceQuery, go } = useApp();
   const initial = PRESETS.find((p) => p.id === (firePreset ?? "").split(":")[0]) ?? PRESETS.find((p) => p.habitat === fireSetup?.world) ?? PRESETS[0];
   const [habId, setHabId] = useState<string>(initial.habitat);
-  const [view, setView] = useState<"base" | "inside">((firePreset ?? "").endsWith(":base") ? "base" : "inside");
+  // Opening the tab shows the base from outside; a preset or an Evidence case opens the room directly.
+  const [view, setView] = useState<"base" | "inside">((firePreset && !firePreset.endsWith(":base")) || fireSetup ? "inside" : "base");
   const [tool, setTool] = useState<Tool>("orbit");
   const [sec, setSec] = useState<SecAxis>("off");
   const [secPos, setSecPos] = useState(0.6);
