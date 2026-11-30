@@ -214,7 +214,7 @@ export default function FireLab() {
     <div className="lab2">
       <header className="lab2-head">
         <nav className="seg big" aria-label="World">
-          {WORLDS.map((w) => <button key={w.id} aria-pressed={world === w.id} onClick={() => applyPreset(PRESETS.find((p) => p.habitat === w.id)!)}>{w.label}</button>)}
+          {WORLDS.map((w) => <button key={w.id} aria-pressed={world === w.id} onClick={() => { applyPreset(PRESETS.find((p) => p.habitat === w.id)!); setView("base"); }}>{w.label}</button>)}
         </nav>
         <div className="seg" role="group" aria-label="View">
           <button aria-pressed={view === "base"} onClick={() => setView("base")}>Base · outside</button>
