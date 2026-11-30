@@ -1,0 +1,8 @@
+Voix off (anglais), début de chaque phrase :
+
+  0.4 s  Ask Fire Lab a question about fire on Mars.
+  3.3 s  It searches NASA's fire experiments and ranks them out of a hundred, best match first.
+ 10.9 s  Open the Mars base, step into the lab.
+ 13.5 s  Add equipment if you need it, then ignite.
+ 18.0 s  The fire spreads, computed live at Mars gravity, down to the second each alarm goes off.
+ 23.5 s  Then measure the air: velocity, streamlines, vorticity and pressure, anywhere in the room.
